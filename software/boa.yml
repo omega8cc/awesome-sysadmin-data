@@ -1,0 +1,11 @@
+name: BOA
+website_url: https://docs.boa.io
+source_code_url: https://github.com/omega8cc/boa
+description: Hosting stack and control panel for Drupal, Backdrop, Grav and Textpattern sites on Devuan.
+licenses:
+  - GPL-2.0
+platforms:
+  - Shell
+  - PHP
+tags:
+  - Control Panels
